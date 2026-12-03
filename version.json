@@ -1,9 +1,9 @@
 {
- "version": "4.10.3-14",
+ "version": "4.10.3-15",
  "game_build": "sc-alpha-4.10.3",
- "size": 11921050,
- "sha256": "7aaa5359643e48674ac8c6397cdc5adda98c95d92823456f7e56d3da58444160",
- "updated": "2026-11-15",
- "note": "번역 제보 반영: 영어로 남은 계약 제목(연구에 필요한 자원 등) 6줄 번역 · 「파티 Supplies」→「파티 용품」 14줄",
- "hash": "7aaa5359643e48674ac8c6397cdc5adda98c95d92823456f7e56d3da58444160"
+ "size": 11914421,
+ "sha256": "031d841f8583b4fa4add60b84c17dcbe453f26c5915ffae9c5d43d04a118fff1",
+ "updated": "2026-12-03",
+ "note": "표기 통일·용어 정리 반영(약 1만 2천 줄)",
+ "hash": "031d841f8583b4fa4add60b84c17dcbe453f26c5915ffae9c5d43d04a118fff1"
 }
